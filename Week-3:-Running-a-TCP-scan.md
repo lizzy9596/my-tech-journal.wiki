@@ -1,0 +1,1 @@
+Running NMAP. In this lab, I learned how to use [NMAP](https://github.com/lizzy9596/my-tech-journal/wiki/NMAP) * [Commands](https://github.com/lizzy9596/my-tech-journal/wiki/Commands) run were: -sT (TCP connect scan), -sS (TCP SYN), -sV (service detection), -A (OS detection) and -p- (scans all tcp ports) * Nmap discovers port 22 open.
