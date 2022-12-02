@@ -8,5 +8,5 @@ Data exfiltration is particularly problematic because the amount of data that ca
 
 ## Preparation
 
-# After this lab, I was able to access the exploited computer's financial statements.
+### After this lab, I was able to access the exploited computer's financial statements.
 ![finacial](https://user-images.githubusercontent.com/113960428/205192755-4d83a6d3-e7b8-4069-bdee-587460289a64.png)
