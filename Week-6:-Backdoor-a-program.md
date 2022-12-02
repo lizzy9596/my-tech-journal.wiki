@@ -14,9 +14,16 @@ Also, when users download arbitrary programs from the internet, they could inadv
 
 ##Questions
 
-* What did you like the most and least about this assignment?
+1. What did you like the most and least about this assignment?
+   
+Seeing the attack happen in real time and the attack being visualized on Eve's computer. I disliked that Eve had more of a role in the lab and Alice is mostly just waiting. 
 
-* What questions do you have?
+2. What questions do you have?
 
-* How likely are you to rethink downloading arbitrary programs from the internet?
+How has this attack been used by threat actors? Is there a way for Eve to be undectable on Alice's computer?
+
+3. How likely are you to rethink downloading arbitrary programs from the internet?
+
+Yes, as a kid there was many times I would download software and apps from random places on the internet. Leading in quite a few viruses. Seeing how quick a attack can happen and the amount the attacker had access to was eye opening. 
+
 
