@@ -5,3 +5,4 @@ Labs
 * [[Lab 1-1]]
 * [[Lab 2-1: Intro to Packet Tracer]]
 * [[Lab 2-2: Observing LAN activity]]
+* [[Lab 3.1 ARP Observation]]
