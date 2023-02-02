@@ -39,3 +39,4 @@ shows the source and destination MAC address of this broadcast.
 #### Deliverable 6.   Repeat the capture and ping- but this time ping Google's Public DNS server - 8.8.8.8 This is important.  What do you see in the ARP request and reply? Can you discern the MAC address for the google DNS server or not?  Can you explain what happened?
 ![pingingGOOgle](https://user-images.githubusercontent.com/113960428/215529137-332ea5ab-d1e6-4a87-a9e7-e7fa4c057a2f.PNG)
 
+The only issue I had in this lab was trying to run the arp command in the cmd prompt not as administrator. 
