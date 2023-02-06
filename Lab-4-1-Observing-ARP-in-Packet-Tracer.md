@@ -60,4 +60,5 @@ Are there IP addresses assigned? no
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-**SUBMIT:** Screenshot of Packet Tracer showing all 4 PC's connected to switch (1 Points
+**SUBMIT:** Screenshot of Packet Tracer showing all 4 PC's connected to switch 
+![ciscopacketlab4-1](https://user-images.githubusercontent.com/113960428/217020494-1c779d21-5c93-4786-8de2-4f5e67f3d1a5.PNG)
