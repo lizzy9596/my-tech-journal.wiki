@@ -1,4 +1,4 @@
-## # I. Analyze Traffic to a Remote Network (different LAN)
+## I. Analyze Traffic to a Remote Network (different LAN)
 
 1. Open a Command Prompt (windows) or Terminal (Linux) 
 2. Open wireshark and start a capture
