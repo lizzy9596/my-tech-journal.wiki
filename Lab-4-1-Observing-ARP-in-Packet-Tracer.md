@@ -12,13 +12,15 @@ In this lab, you will use Packet Tracer to simulate a small network consisting o
 
 3. Hold the mouse over each computer to see the configuration. Gather information about the devices and answer the following questions
 SUBMIT: 
-* What is the MAC address of PC0? 00E0.F706.9E8A
-* Is there an IP address? no
+* **What is the MAC address of PC0?** 00E0.F706.9E8A
+* **Is there an IP address?** no
 > Hold the mouse over the switch to see the configuration.
 Are there IP addresses assigned? no
+
 4. Click on PC0 - Desktop Tab
 5. Open the Command Prompt 
 6. Type arp  –a to  see the arp table and review to see if there are any entries
+
 7. Assign IP addresses to the computers (use 4 addresses on the same network : 10.10.10.X) 
 * What does it mean for PCs to be "on the same network"? 
 8. Select the computer, then Config tab, then FastEthernet0 ( Fa0)
@@ -44,14 +46,17 @@ Are there IP addresses assigned? no
 
 13. On PC0, open the Desktop and select Command Prompt.
 * From the command prompt on PC0, ping PC3 using it’s IP address.
-SUBMIT (2 Points) Screenshot showing successful ping between PC0 and PC3
+
+**SUBMIT:** Screenshot showing successful ping between PC0 and PC3
+![pingciscocomputer1to3](https://user-images.githubusercontent.com/113960428/217019473-1864df03-c068-4b94-b495-05f13682fcfe.PNG)
+
 * Verify that all of the PC's can ping one another.  If not, troubleshoot and fix!
 * Now, inspect the configuration of the Switch using the steps outlined above in step 6 for the CLI and show mac-address-table.
-SUBMIT : Complete the following table 
+**SUBMIT:** Complete the following table 
 
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-SUBMIT: Screenshot of Packet Tracer showing all 4 PC's connected to switch (1 Points
+**SUBMIT:** Screenshot of Packet Tracer showing all 4 PC's connected to switch (1 Points
