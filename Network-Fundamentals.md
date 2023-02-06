@@ -6,4 +6,4 @@ Labs
 * [[Lab 2-1: Intro to Packet Tracer]]
 * [[Lab 2-2: Observing LAN activity]]
 * [[Lab 3.1 ARP Observation]]
-* [[Lab 3-1 Exploring Broadcast Domains]]
+* [[Lab 3 2 Exploring Broadcast Domains]
