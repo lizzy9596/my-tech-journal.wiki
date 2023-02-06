@@ -7,21 +7,21 @@ In this lab, you will use Packet Tracer to simulate a small network consisting o
 1. Start Packet Tracer and sign in with your Cisco Academy Credentials
 2. Use the Devices Section in the lower left to build a simple network diagram using 4 generic 
    computers and a switch
-  Select the Device Category, locate the device you want, and click-drag into the workspace
-   Do not connect the computers to the switch yet. (will embed graphic)
+  * Select the Device Category, locate the device you want, and click-drag into the workspace
+  * Do not connect the computers to the switch yet. (will embed graphic)
 
-Hold the mouse over each computer to see the configuration. Gather information about the devices and answer the following questions
-SUBMIT: (1 Point)
-What is the MAC address of PC0?
-Is there an IP address?
-Hold the mouse over the switch to see the configuration.
-Are there IP addresses assigned?
-Click on PC0 - Desktop Tab
-Open the Command Prompt 
-Type arp  –a to  see the arp table and review to see if there are any entries
-Assign IP addresses to the computers (use 4 addresses on the same network : 10.10.10.X) What does it mean for PCs to be "on the same network"?
-Select the computer, then Config tab, then FastEthernet0 ( Fa0)
-Configure the IP addresses as follows.  Use a netmask of 255.255.255.0 
+3. Hold the mouse over each computer to see the configuration. Gather information about the devices and answer the following questions
+SUBMIT: 
+* What is the MAC address of PC0? 00E0.F706.9E8A
+* Is there an IP address? no
+> Hold the mouse over the switch to see the configuration.
+Are there IP addresses assigned? 
+4. Click on PC0 - Desktop Tab
+5. Open the Command Prompt 
+6. Type arp  –a to  see the arp table and review to see if there are any entries
+7. Assign IP addresses to the computers (use 4 addresses on the same network : 10.10.10.X) What does it mean for PCs to be "on the same network"?
+8. Select the computer, then Config tab, then FastEthernet0 ( Fa0)
+### Configure the IP addresses as follows.  Use a netmask of 255.255.255.0 
 PC	IP Address
 0	10.10.10.100
 1	10.10.10.101
