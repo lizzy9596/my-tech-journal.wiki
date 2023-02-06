@@ -55,10 +55,10 @@ Are there IP addresses assigned? no
 * Now, inspect the configuration of the Switch using the steps outlined above in step 6 for the CLI and show mac-address-table.
 **SUBMIT:** Complete the following table 
 
-| First Header  | Second Header |
+| mac address  | port |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| 000b.beb2.03b7  | Fa0/11  |
+| 00e0.8f03.37a1  | Fa0/12  |
 
 **SUBMIT:** Screenshot of Packet Tracer showing all 4 PC's connected to switch 
 ![ciscopacketlab4-1](https://user-images.githubusercontent.com/113960428/217020494-1c779d21-5c93-4786-8de2-4f5e67f3d1a5.PNG)
