@@ -11,7 +11,8 @@ In this lab, you will use Packet Tracer to simulate a small network consisting o
   * Do not connect the computers to the switch yet. (will embed graphic)
 
 3. Hold the mouse over each computer to see the configuration. Gather information about the devices and answer the following questions
-SUBMIT: 
+
+**SUBMIT:** 
 * **What is the MAC address of PC0?** 00E0.F706.9E8A
 * **Is there an IP address?** no
 > Hold the mouse over the switch to see the configuration.
