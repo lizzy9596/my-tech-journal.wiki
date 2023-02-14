@@ -8,3 +8,4 @@ Labs
 * [[Lab 3.1 ARP Observation]]
 * [[Lab 3 2 Exploring Broadcast Domains]]
 * [[Lab 4-1 Observing ARP in Packet Tracer]]
+* [[Lab 4-2 - Simple Routing Lab]]
