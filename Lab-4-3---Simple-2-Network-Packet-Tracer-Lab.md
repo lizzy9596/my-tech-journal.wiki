@@ -18,7 +18,7 @@ Packet Tracer Simple 2 Network - Class Lab
 **5. Ping server from laptop**
 
 ### Submit: screenshot of successful ping (2 Points)
-
+![Screenshot 2023-02-19 162513](https://user-images.githubusercontent.com/113960428/219976564-874e8b75-c7cd-4b43-bde6-bb31684de265.png)
 
 ## Traffic Analysis in Packet Tracer
 
@@ -35,6 +35,7 @@ Packet Tracer Simple 2 Network - Class Lab
 **6. Review Packet Details of a HTTP Packet in the Simulation Panel**
 
 ### SUBMIT: Screenshot of Details (Inbound or Outbound PDU) of a HTTP packet that includes the Source/Destination MAC, Source/Destination IP Address (2 Points)
+![Screenshot 2023-02-19 163147](https://user-images.githubusercontent.com/113960428/219976567-2cd154af-a358-4ae5-831b-b1ac08a1ea42.png)
 
 ## Practice Saving Router config
 
@@ -51,12 +52,14 @@ Packet Tracer Simple 2 Network - Class Lab
 **6. Check router to make sure Interface IP's are still there**
 
 **7. Submit Screenshot of CNCS Router showing IP address on an Interface (2 Points)**
+![Screenshot 2023-02-19 163322](https://user-images.githubusercontent.com/113960428/219976570-3341c9f0-37cf-4c85-9841-a697a7fe39f5.png)
 
  
 ### Documentation
 1. Document the use of "Simulation Mode"
 2. Document how to save configurations on routers
 3. Enter useful Packet Tracer Tips/Tricks you pick up
+ use no shut to connect router easier
  
 
  
