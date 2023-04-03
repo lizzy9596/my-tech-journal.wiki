@@ -35,6 +35,7 @@ Screenshot of ENG-PC1 pinging ENG-PC2 (2 Points)
 ![image](https://user-images.githubusercontent.com/113960428/229544081-b3e2304d-4ee2-46a3-9a0c-9d065a678f2b.png)
 
 Screenshot of MKT-PC2 pinging MKT-PC3 (2 Points)
+![image](https://user-images.githubusercontent.com/113960428/229548347-4cd206b6-3b53-494e-a490-43f25cdb88b1.png)
 
 Screenshot of ACT-PC1 pinging ACT-PC3 (2 Points)
 ![image](https://user-images.githubusercontent.com/113960428/229546483-dfebae7c-2e86-47a1-a7b9-0bdfadc62d95.png)
