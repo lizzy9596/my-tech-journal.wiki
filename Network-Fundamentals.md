@@ -13,3 +13,4 @@ Labs
 * [[Lab 5-1 - Routing lab]]
 * [[Lab 6-2 - Classful Subnetting]]
 * [[Lab 11-1 - Packet traqcer]]
+* [[LAB 12-2- Building a WLAN in Packet Tracer]]
