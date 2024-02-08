@@ -14,7 +14,11 @@
        *  Select Active Directory Domain Services. Pick Active Directory Domain
        *  Choose the restart desination server option, and select yes on the confirmation dialog.
 
- After we will need to add Forward and Reverse Lookup Zones in the DNS Manager
+ After we will need to add Forward and Reverse Lookup Zones in the DNS Manager.
+
+Make sure to create users in Active directory
+![image](https://github.com/lizzy9596/my-tech-journal/assets/113960428/baaaa923-823d-4e3a-a8a4-954d975facb1)
+
 
 ## Powershell commands to see if WSK01 is configured correctly
 * nslookup 10.0.5.2 (this will perform a reverse dns query)
