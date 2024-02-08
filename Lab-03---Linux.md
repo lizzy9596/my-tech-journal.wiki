@@ -1,6 +1,10 @@
 ## Lab 03 Linux Configuration
 
 This shows the process of setting the network configuration: [video tutorial](https://drive.google.com/file/d/159rkSPeDkNa1tEDCzLfifZNbSoiXVGUq/view).
+Configuration steps:
+-nmtui
+-add in network settings
+-systemctl restart network
 
 Before getting remote acecess to dhcp from wsk01 I tested out the network configuration by pinging. After I was able to gain remote acess to dhcp.
 
