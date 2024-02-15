@@ -1,5 +1,12 @@
 ## Linux File Permissions
 
+Steps
+![image](https://github.com/lizzy9596/my-tech-journal/assets/113960428/ec45bb47-73d3-4973-a0fe-5dce5fdeef1a)
+added users
+
+
+
+
 > To create groups make sure your in root or use the su command
 
 To create a group use the command `groupadd`: 
