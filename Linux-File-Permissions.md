@@ -9,7 +9,6 @@ Steps
 > create the groups
 
 
-> To create groups make sure your in root or use the su command
 
 To create a group use the command `groupadd`: 
 
