@@ -1,6 +1,7 @@
 ## Linux File Permissions
 
 Steps
+
 ![image](https://github.com/lizzy9596/my-tech-journal/assets/113960428/ec45bb47-73d3-4973-a0fe-5dce5fdeef1a)
 added users
 
