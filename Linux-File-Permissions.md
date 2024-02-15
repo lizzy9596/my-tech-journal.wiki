@@ -5,7 +5,8 @@ Steps
 ![image](https://github.com/lizzy9596/my-tech-journal/assets/113960428/ec45bb47-73d3-4973-a0fe-5dce5fdeef1a)
 > added users
 
-
+![image](https://github.com/lizzy9596/my-tech-journal/assets/113960428/b159cc51-9d37-4388-b1e5-7f4f446f1e16)
+> create the groups
 
 
 > To create groups make sure your in root or use the su command
