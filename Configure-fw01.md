@@ -1,10 +1,17 @@
-Network Adapter:
+### Network Adapter:
 
 ![{46C557D6-E8F6-4252-9AFC-65617073449A}](https://github.com/user-attachments/assets/0e94903d-10c3-4615-a054-63bb8bbe3fe3)
 
-Setting the hostname:
+### Setting the hostname:
 ![{D878DDB1-EDB6-4CAA-9C82-B986B23CC735}](https://github.com/user-attachments/assets/f51a9ede-7a86-434d-914d-6ba606051025)
 > Continue to exit until you see the hostname.
+
+### Interface assignment:
+![{356DB4B6-13EE-42A5-B8F1-4D897494E319}](https://github.com/user-attachments/assets/e20a06bf-62ed-479a-bd77-84657da40857)
+![{4764BDCB-39C9-41A6-933B-C422DB5C7D57}](https://github.com/user-attachments/assets/031ae074-f833-4182-832d-0f1fc1f0eee8)
+
+### Gateway and DNS:
+![{793DCEE2-11EB-451B-8644-5CCB9D857777}](https://github.com/user-attachments/assets/e5b91893-aa70-47ae-8247-f88b54399992)
 
 
 
