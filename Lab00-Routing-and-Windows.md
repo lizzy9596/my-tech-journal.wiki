@@ -1,0 +1,20 @@
+### AD01 Configuration
+* Make sure it is connected to the internet
+* use sconfig and configure
+
+#### Configuration of AD01 Server
+* On AD01 invoke Powershell and use the CLI to install AD (below)
+![{252864C3-3386-4D48-AD17-21BBE33CBB01}](https://github.com/user-attachments/assets/1185390f-19ab-4f57-a7c7-1d8fb5012bd6)
+* Then install the forest(below)
+![{09D5B7D4-C833-408C-867C-D3B61AAA87B0}](https://github.com/user-attachments/assets/3b074acd-eb3c-4b50-b86e-0cf56bcb0a8b)
+
+### Configure MGMT01
+MGMT01 is a Server 2019 with GUI. (taken from lab)
+* use sconfig to make updates manual
+* Configuration for server management
+> *add ad01 to the list of managed servers
+
+![{099C7F24-35FE-411B-A215-78CB2BA45213}](https://github.com/user-attachments/assets/2a8756e2-1a13-4665-b544-62a0c6893ec6)
+
+
+### Lecture Notes
