@@ -18,4 +18,4 @@ MGMT01 is a Server 2019 with GUI. (taken from lab)
 
 ### Troubleshooting
 
-###[[Lecture Notes]]
+### [[ Lecture Notes ]]
