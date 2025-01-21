@@ -1,3 +1,16 @@
+###  Fw01 Configuration 
+Configure the firewall using the prompts
+* Don't select VLANs
+* em0 is WAN and em1 is LAN 
+* WAN interface is set to my assigned IP (10.0.17.110), the LAN IP is set to 10.0.5.2/24
+* WAN upstream gateway address is 10.0.17.2
+> don't use IPv6 on WAN nor LAN
+
+> don't use firewall for DHCP on the LAN
+
+### WKS01 Configuration
+* Using lusrmgr.msc create a new super admin user ( [Instructions ](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?tab=t.0#heading=h.guaw6r7wcr5j) )
+
 ### AD01 Configuration
 * Make sure it is connected to the internet
 * use sconfig and configure
@@ -16,6 +29,15 @@ MGMT01 is a Server 2019 with GUI. (taken from lab)
 > *add ad01 to the list of managed servers
 
 ![{099C7F24-35FE-411B-A215-78CB2BA45213}](https://github.com/user-attachments/assets/2a8756e2-1a13-4665-b544-62a0c6893ec6)
+
+After adding the roles and features, add user accounts in Active directory:
+* first.lastname (domain named user)
+* first.lastname-adm (domain named admin)
+
+Next add the DNS records:
+* Create a Reverse Lookup Zone for the 10.0.5 network
+* Create an A record and PTR record for fw01-yourname
+
 
 ### Troubleshooting
 After receiving this error
