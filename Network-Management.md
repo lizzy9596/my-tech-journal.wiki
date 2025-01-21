@@ -12,6 +12,14 @@
 #### Management Information Base
 * Contains a Heirarchal list of object identifiers
 * SNMP Compliant systems map OIDS to system parameters
+#### Ports and protocols
+**Example:**
+- pfsense supports SNMP
+- When enabled, it will listen for requests to ports 161/UDP
+- An External system will use an SNMP client to query fw01
+#### Traps
+* An Alternative is to set a condition on the SNMP enabled device, where when a certain threshold is reached.
+
 
 ### Proprietary Agents
 
