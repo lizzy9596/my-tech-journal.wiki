@@ -17,5 +17,8 @@ MGMT01 is a Server 2019 with GUI. (taken from lab)
 ![{099C7F24-35FE-411B-A215-78CB2BA45213}](https://github.com/user-attachments/assets/2a8756e2-1a13-4665-b544-62a0c6893ec6)
 
 ### Troubleshooting
+After receiving this error
+
+I was able to solve the issue by changing the domain of the system in the system properties setting and restarting the vm. 
 
 ### [[ Lecture Notes ]]
