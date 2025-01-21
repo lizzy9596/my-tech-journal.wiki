@@ -1,5 +1,11 @@
 MGMT01 is a Server 2019 with GUI. (taken from lab)
 * use sconfig to make updates manual
+* IP address is 10.0.5.10
+* gateway is 10.0.5.2
+* DNS should be set to the IP of the new DNS server (ad01 - 10.0.5.5)
+* Hostname should be mgmt01-firstname
+* Join it to your domain (in system properties and use the login for ad01)
+
 * Configuration for server management
 > *add ad01 to the list of managed servers
 
