@@ -2,7 +2,7 @@
 
 ### [[ WKS01 Configuration ]]
 
-### AD01 Configuration
+### [[ AD01 Configuration ]]
 * Make sure it is connected to the internet
 * use sconfig and configure
 
