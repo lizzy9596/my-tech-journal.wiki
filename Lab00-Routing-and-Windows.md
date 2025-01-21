@@ -6,6 +6,7 @@
 * On AD01 invoke Powershell and use the CLI to install AD (below)
 ![{252864C3-3386-4D48-AD17-21BBE33CBB01}](https://github.com/user-attachments/assets/1185390f-19ab-4f57-a7c7-1d8fb5012bd6)
 * Then install the forest(below)
+
 ![{09D5B7D4-C833-408C-867C-D3B61AAA87B0}](https://github.com/user-attachments/assets/3b074acd-eb3c-4b50-b86e-0cf56bcb0a8b)
 
 ### Configure MGMT01
@@ -18,6 +19,9 @@ MGMT01 is a Server 2019 with GUI. (taken from lab)
 
 ### Troubleshooting
 After receiving this error
+
+![dsa msc-error (1)](https://github.com/user-attachments/assets/650dc527-badd-4309-ad24-f599314ebb07)
+=
 
 I was able to solve the issue by changing the domain of the system in the system properties setting and restarting the vm. 
 
