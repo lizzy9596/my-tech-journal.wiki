@@ -1,12 +1,4 @@
 ### [[ Fw01 Configuration ]]
-Configure the firewall using the prompts
-* Don't select VLANs
-* em0 is WAN and em1 is LAN 
-* WAN interface is set to my assigned IP (10.0.17.110), the LAN IP is set to 10.0.5.2/24
-* WAN upstream gateway address is 10.0.17.2
-> don't use IPv6 on WAN nor LAN
-
-> don't use firewall for DHCP on the LAN
 
 ### WKS01 Configuration
 * Using lusrmgr.msc create a new super admin user ( [Instructions ](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?tab=t.0#heading=h.guaw6r7wcr5j) )
