@@ -28,3 +28,6 @@
 
 `save`
 
+Configuring fw01 for DNS forwarding 
+![{C408FBDE-4A89-4D30-BB11-8B23F484A71B}](https://github.com/user-attachments/assets/aa9cad81-a08d-4fe3-a69b-d73448c258c3)
+
