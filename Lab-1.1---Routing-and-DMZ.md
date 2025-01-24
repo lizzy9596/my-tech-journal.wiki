@@ -4,5 +4,5 @@ This lab focuses on configuring the network.
 ### [[Configure rw01]]
 ### [[Configure fw01 ]]
 ### [[Configure web01]]
-
+### [[Configure log01]]
 
