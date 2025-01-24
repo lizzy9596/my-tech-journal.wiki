@@ -13,5 +13,18 @@
 ### Gateway and DNS:
 ![{793DCEE2-11EB-451B-8644-5CCB9D857777}](https://github.com/user-attachments/assets/e5b91893-aa70-47ae-8247-f88b54399992)
 
+### Configure fw01 for NAT and DNS Forwarding:
+`configure`
 
+`set nat source rule 10 description "NAT FROM DMZ to WAN"`
+
+`set nat source rule 10 outbound-interface eth0`
+
+`set nat source rule 10 source address 172.16.50.0/29`
+
+`set nat source rule 10 translation address masquerade`
+
+`commit`
+
+`save`
 
