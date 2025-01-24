@@ -6,3 +6,9 @@ This lab focuses on configuring the network.
 ### [[Configure web01]]
 ### [[Configure log01]]
 
+### How to add a superuser in Centos 7:
+> sudo adduser user
+
+> sudo passwd user
+
+> usermod -aG wheel user
