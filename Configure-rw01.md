@@ -15,3 +15,7 @@
 ![{F6AD6E38-9419-47F1-B24D-8890130EF264}](https://github.com/user-attachments/assets/f86c45a8-0d19-4e43-9c74-89b37a1e44fa)
 
 > If having difficulties connecting to the internet open nmtui and manually configure.
+## After configuring everything 
+add the following IP route 
+![image](https://github.com/user-attachments/assets/7e2c1e3d-f6f5-4161-bec2-957ac5e7784b)
+
