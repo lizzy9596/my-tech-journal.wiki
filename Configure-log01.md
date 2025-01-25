@@ -10,3 +10,6 @@ Configuration and routing were correct but the system was unable to ping Google 
 To resolve I opened in Nano and edited the file.
 ![{66BA2BD7-E4CB-4617-87ED-7F01E0815197}](https://github.com/user-attachments/assets/712d397e-f5d1-4e0f-b7ec-6cd628695107)
 
+## Configuring rsyslog services on log01
+
+
