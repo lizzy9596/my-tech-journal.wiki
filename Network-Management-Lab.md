@@ -5,9 +5,11 @@ In this lab, we are going to configure SNMP services on fw01, web01 and ad01.  W
 
 Lab parts:
 
-[Configure snmp](https://github.com/lizzy9596/my-tech-journal/wiki/Network-Management-Lab/_edit#configure-snmp)
-
-[install and test snmp client on nmon01](https://github.com/lizzy9596/my-tech-journal/wiki/Network-Management-Lab#install-and-test-snmp-client-on-nmon01)
+1. [Configure snmp](https://github.com/lizzy9596/my-tech-journal/wiki/Network-Management-Lab/_edit#configure-snmp)
+2. [Configure Nmon01](https://github.com/lizzy9596/my-tech-journal/wiki/Network-Management-Lab/_edit#configure-nmon01)
+3. [Install snmp Client on nmon01](https://github.com/lizzy9596/my-tech-journal/wiki/Network-Management-Lab#install-and-test-snmp-client-on-nmon01)
+4. [Install snmpd on web01](https://github.com/lizzy9596/my-tech-journal/wiki/Network-Management-Lab/_edit#install-snmpd-on-web01)
+5. 
 
 ## Configure SNMP
 To start this lab I had to configure my firewall to allow SNMP. I did this by opening pfsense on the wks01 browser. After this I went to "Services" and then "SNMP". Here I enabled SNMP Daemon and did the below SNMP Daemon Setting. Finally, I set the interface binding to LAN. I saved and restarted after,
