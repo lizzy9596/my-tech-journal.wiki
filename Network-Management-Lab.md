@@ -35,6 +35,16 @@ After successfully configuring the network and disabling the ssh on the root acc
 snmpwalk -Os -c SYS265 -v2c FW01-isaiah system
 
 ## Install SNMPD on web01
+Following similar steps to the configuration of nmon01 I was able to ssh into web01 and install snmpd
+![{47978D79-99A8-4730-ABBF-F5E55FB412CA}](https://github.com/user-attachments/assets/52326201-d211-44da-9863-c9a9c6430ef6)
+
+I was then able to install snmp on web01 using the command `sudo yum install net-snmp-utils net-snmp`.
+
+After the install I needed to back up my configuration. To do this I first went into the snmpd conf directory by running `sudo mv snmpd.conf`
+and then ran `sudo mv snmpd.conf snmpd.snmp.conf.backup` to backup the file.
+
+I then ran the command sudo nano snmpd.conf to edit the new configuration file. I added the following code.
+
 ## Install SNMP Service on AD01
 ## Install SNMP Tools on MGMT01
 ## Enable Remote Management on AD01
