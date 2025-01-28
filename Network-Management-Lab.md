@@ -43,7 +43,9 @@ I was then able to install snmp on web01 using the command `sudo yum install net
 After the install I needed to back up my configuration. To do this I first went into the snmpd conf directory by running `sudo mv snmpd.conf`
 and then ran `sudo mv snmpd.conf snmpd.snmp.conf.backup` to backup the file.
 
-I then ran the command sudo nano snmpd.conf to edit the new configuration file. I added the following code.
+I then ran the command sudo nano snmpd.conf to edit the new configuration file. I added the following code. (I ended up editing in vi)
+![{7B0A1E2D-63C6-42C5-8B4C-A1F2DF17A560}](https://github.com/user-attachments/assets/315cbc1d-a1bb-4cd0-8828-3e7b3d51f6e3)
+
 
 ## Install SNMP Service on AD01
 ## Install SNMP Tools on MGMT01
