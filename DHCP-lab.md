@@ -8,3 +8,4 @@ To start I opened the GUI for fw01 on wks01 and went to the services tab. I then
 I then was able to successfully connect wks01 to the new dhcp
 ![{4936DD4A-D737-425B-BC39-9FAB399BEDB5}](https://github.com/user-attachments/assets/75442727-ff1b-4818-bb13-45ea02a88e0b)
 
+I then created a Powershell script “dhcp_check.ps1” in notepad. 
