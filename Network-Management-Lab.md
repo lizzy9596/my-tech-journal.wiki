@@ -67,7 +67,12 @@ I received an error when trying to manage ad01.
 To resolve this I needed to ssh into ad01 and allow it in the firewall. 
 
 To ssh I had difficulties and used the following website [resource](https://docs.vultr.com/how-to-install-openssh-on-windows-server-2019-or-2022).
-I first ran the command 'Add-WindowsCapability -Online -Name OpenSSH.Server' to install OpenSSH and then `Add-WindowsCapability -Online -Name OpenSSH.Client` to run the client.
+I first ran the command `Add-WindowsCapability -Online -Name OpenSSH.Server` to install OpenSSH and then `Add-WindowsCapability -Online -Name OpenSSH.Client` to run the client. After I started sshd using `Start-Service sshd`.
+
+I was then able to ssh into ad01 and run the following command to allow remote management: `Set-NetFirewallRule -DisplayGroup "Remote Event Log Management`.
 
 ## SNMP Service Security Properties on AD01
+After configuring I was able to, adjust the SNMP service properties on AD01 to add the SYS265 community string and limit queries to those from nmon01.(from lab) 
+![{939DAD54-E083-4F4A-9BE0-88F2ACB3E07C}](https://github.com/user-attachments/assets/45a2e59d-5066-44e1-b84f-bae2127246ff)
+
 ## Capturing snmp packets nmon01->web01
