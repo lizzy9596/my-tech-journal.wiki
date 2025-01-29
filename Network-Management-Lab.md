@@ -34,7 +34,7 @@ After I disabled ssh on nmon01 in the root account using the command: `sudo nano
 After successfully configuring the network and disabling the ssh on the root account, I was able ssh into nmon01 on mgmt.  I ran the command 'sudo yum install net-snmp-utils` to install SNMP Client.
 
 ![image](https://github.com/user-attachments/assets/42eaa218-ded7-434e-93ad-c9ecff6b7896)
-snmpwalk -Os -c SYS265 -v2c FW01-isaiah system
+snmpwalk -Os -c SYS265 -v2c FW01-elizabeth system
 
 ## Install SNMPD on web01
 Following similar steps to the configuration of nmon01 I was able to ssh into web01 and install snmpd
