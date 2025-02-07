@@ -9,4 +9,7 @@ To start I made sure mgmt01 was connected to the LAN network, I then opened the 
 ![{30C59289-9779-4A05-BBAB-DC52B9EBCCA3}](https://github.com/user-attachments/assets/4416b8cd-b6be-432a-8ec4-e79c8b7928c0)
 
 I then created a new user.
+![{96B42908-EAFE-4587-B60D-4B8D76833AC8}](https://github.com/user-attachments/assets/3dc92ded-13f0-4299-a61b-3bf452217d74)
+
+
 
