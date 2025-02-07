@@ -1,1 +1,2 @@
 * [[Lab 1.1 - Routing and DMZ]]
+* [[Lab 2.2 Syslog Organization on log01]]
