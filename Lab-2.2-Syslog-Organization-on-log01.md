@@ -1,15 +1,35 @@
 # Syslog Organization on log01
 
 ## Parts:
-[Set up mgmt01](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01#set-up-mgmt01)
+1. [Set up mgmt01](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01#set-up-mgmt01)
+ 
+     A. [Set  up NAT and DNS forwarding](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#set-up-nat-and-dns-forwarding-to-lan)
+    
+    B. [Remote Desktop install](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#remote-desktop-install)
 
 ## Set up mgmt01
 To start I made sure mgmt01 was connected to the LAN network, I then opened the GUI and configured the system as followed. 
 ![{074EFC1B-CE38-4B9E-9E8B-702D43BAD00D}](https://github.com/user-attachments/assets/ee2e6463-3cb2-403a-98e2-0310c48f9ef4)
 ![{30C59289-9779-4A05-BBAB-DC52B9EBCCA3}](https://github.com/user-attachments/assets/4416b8cd-b6be-432a-8ec4-e79c8b7928c0)
 
-I then created a new user.
+I then ran the command `sudo -i` to run commands in root. I then changed the password of root using `passwd` and created a new user: 
+
 ![{96B42908-EAFE-4587-B60D-4B8D76833AC8}](https://github.com/user-attachments/assets/3dc92ded-13f0-4299-a61b-3bf452217d74)
 
+### Set up NAT and DNS forwarding to LAN
+I need to change the firewalls to get mgmt01 to connect to the internet. To start I opened fw01 and entered the configuration mode.
+
+To create a NAT rule for LAN to WAN I ran the below:
+![{C5713A55-FE6F-4017-8F8A-BB7EF9D08A98}](https://github.com/user-attachments/assets/9a3cb0ac-355b-46c3-bccb-841b48f19b00)
+![{9629DDC6-4451-44EE-8DA2-4A7D316BCD30}](https://github.com/user-attachments/assets/91ca5212-b8fe-404a-84fd-d544e0715d2e)
+
+Next, I configured the DNS forwarding to the DMZ network:
+![{866050B8-549D-41E4-AA6C-DE29800C0C90}](https://github.com/user-attachments/assets/1a4f84c3-2e5c-403b-a553-29fb97268159)
+
+After I was able to ping google!
+![{E8D2B69B-3932-441C-B0FC-C70129ED9387}](https://github.com/user-attachments/assets/a3dcd446-ed2e-450d-92f4-f567737a864f)
+
+### Remote Desktop install
+Following the tutorial in the lab I was then able to set up a remote desktop on the system. I first logged into chrome under my email. After logging in I navigated to remotedesktop.google.com. 
 
 
