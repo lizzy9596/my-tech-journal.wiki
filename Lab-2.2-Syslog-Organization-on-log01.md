@@ -30,6 +30,6 @@ After I was able to ping google!
 ![{E8D2B69B-3932-441C-B0FC-C70129ED9387}](https://github.com/user-attachments/assets/a3dcd446-ed2e-450d-92f4-f567737a864f)
 
 ### Remote Desktop install
-Following the tutorial in the lab I was then able to set up a remote desktop on the system. I first logged into chrome under my email. After logging in I navigated to remotedesktop.google.com. 
+Following the tutorial in the lab I was then able to set up a remote desktop on the system. I first logged into chrome under my email. After logging in I navigated to remotedesktop.google.com. Here I went to _set up via SSH_ and downloaded the Debian distribution. I then navigated to the download folder `cd /home/elizabeth/Downloads`. I then ran the command `sudo apt install ./chrome-remote-desktop_current_amd64.deb`. to download the remote desktop. 
 
 
