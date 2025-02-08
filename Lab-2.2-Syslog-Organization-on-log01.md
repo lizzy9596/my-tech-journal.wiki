@@ -78,6 +78,7 @@ To start I ssh into the firewall from mgmt01. After I went into the yvos configu
 Next I needed to generate some failed login attempts. I simply repeated used the wrong credentials to try and ssh into the firewall
 
 ### Install Tree on log01
-To view the logs I needed to first install tree on log01. 
+To view the logs I needed to first install tree on log01. To do this I had to first configure the base settings following this [guide](https://www.tecmint.com/fix-cannot-find-a-valid-baseurl-for-repo/). I went into the file using `/etc/yum.repos.d/CentOS-Base.repo`. I uncommented the base URL lines and changed mirror to vault. The file is now as shown: 
+
 
 
