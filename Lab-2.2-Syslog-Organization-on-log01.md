@@ -11,6 +11,8 @@
 
 3. [**web01 logging**](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#web01-logging-authorization-events)
 
+4. [fw01-logging](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#fw01-logging-authorization-events)
+
 ## Set up mgmt01
 To start I made sure mgmt01 was connected to the LAN network, I then opened the GUI and configured the system as followed. 
 ![{074EFC1B-CE38-4B9E-9E8B-702D43BAD00D}](https://github.com/user-attachments/assets/ee2e6463-3cb2-403a-98e2-0310c48f9ef4)
@@ -61,8 +63,21 @@ On web01 I modified the rsyslog client configuration so events are forwarded to 
 
 ![{18647EB8-A981-4713-9DAA-68DABCE35A17}](https://github.com/user-attachments/assets/a4bd69eb-45ea-4197-811e-919851501592)
 
-I then restarted rsyslog and ssh into web01 from rw01. Making sure to have a few failed attempts to get logs. After generating logs I ssh into log01 from mgmt01 to view the logs generated. I then ran this command to see the logs. `cat /var/log/remote-syslog/web01-elizabeth/2025.02.07.SEC350-log`.
+I then restarted rsyslog and ssh into web01 from rw01. Making sure to have a few failed attempts to get logs. After generating logs I ssh into log01 from mgmt01 to view the logs generated. I then ran this command to see the logs. `cat /var/log/remote-syslog/web01-elizabeth/`.
 
+I had some issues generating logs I only got the following: 
+![{E743BBF1-C727-485A-B3F1-2720C52888DE}](https://github.com/user-attachments/assets/74a16373-f86c-486f-8a0b-bcb5ef9e4a02)
 
+After some troubleshooting I realized it was a typo in my configuration file, I'm now able to view the log messages. 
+![{27C18A7D-E78F-457D-B03A-07E8B4269FED}](https://github.com/user-attachments/assets/1c2df425-e476-4c01-bca5-e8fd4b8a1f06)
+
+## fw01: Logging Authorization Events
+To start I ssh into the firewall from mgmt01. After I went into the yvos configuration to send authentication messages from fw01 to log01. Using the below commands. 
+![{D2C7FFF9-802A-4CE5-9E83-99C05851E149}](https://github.com/user-attachments/assets/ff6e3c2f-9e10-4600-823c-f0398646a5a1)
+
+Next I needed to generate some failed login attempts. I simply repeated used the wrong credentials to try and ssh into the firewall
+
+### Install Tree on log01
+To view the logs I needed to first install tree on log01. 
 
 
