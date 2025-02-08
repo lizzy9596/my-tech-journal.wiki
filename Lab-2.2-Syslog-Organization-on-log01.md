@@ -47,5 +47,14 @@ https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf)
 
 ![{22A088FD-4931-485A-9598-0232846831D5}](https://github.com/user-attachments/assets/cc4852b0-f11c-47dd-ba5e-c501db7a29bb)
 
+I then went into web01 and ran the command `logger -t SEC350 Testing web01->log01 custom rsyslog configuration` to send a log. 
+
+Next I ran the following commands on mgmt01 to see the logs created:
+![{75866C08-0DEC-4C03-B69E-20DA227005E6}](https://github.com/user-attachments/assets/67e67970-640e-405f-866e-cd0d298f8d23)
+![{D72B86F5-F50B-43B8-BFA7-AA010E46FBD1}](https://github.com/user-attachments/assets/f514d6d6-d0fa-4ab0-a611-b7431fb194c2)
+
+
+
+
 
 
