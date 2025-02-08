@@ -79,6 +79,12 @@ Next I needed to generate some failed login attempts. I simply repeated used the
 
 ### Install Tree on log01
 To view the logs I needed to first install tree on log01. To do this I had to first configure the base settings following this [guide](https://www.tecmint.com/fix-cannot-find-a-valid-baseurl-for-repo/). I went into the file using `/etc/yum.repos.d/CentOS-Base.repo`. I uncommented the base URL lines and changed mirror to vault. The file is now as shown: 
+![{607C8EEC-61A7-4354-B4AA-2ED02A22DE4E}](https://github.com/user-attachments/assets/e32cfce7-f458-4179-9efc-db5568d8acb8)
+
+I was then able to run `sudo yum install tree`
+After installation I was able to see the logs:
+
+![{A117FC06-7A27-47DC-9158-E806A0257163}](https://github.com/user-attachments/assets/39598dc2-af90-44d6-b318-57c43e18d0a5)
 
 
 
