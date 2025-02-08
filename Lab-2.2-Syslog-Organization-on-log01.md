@@ -1,13 +1,15 @@
 # Syslog Organization on log01
 
 ## Parts:
-1. [Set up mgmt01](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01#set-up-mgmt01)
+1. [**Set up mgmt01**](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01#set-up-mgmt01)
  
-     A. [Set  up NAT and DNS forwarding](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#set-up-nat-and-dns-forwarding-to-lan)
+     A. [**Set  up NAT and DNS forwarding**](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#set-up-nat-and-dns-forwarding-to-lan)
     
-    B. [Remote Desktop install](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#remote-desktop-install)
+    B. [**Remote Desktop install**](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#remote-desktop-install)
 
-2. [log01 log management](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#log01-log-organization-on-log01)
+2. [**log01 log management**](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#log01-log-organization-on-log01)
+
+3. [web01 logging](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#web01-logging-authorization-events)
 
 ## Set up mgmt01
 To start I made sure mgmt01 was connected to the LAN network, I then opened the GUI and configured the system as followed. 
@@ -53,7 +55,13 @@ Next I ran the following commands on mgmt01 to see the logs created:
 ![{75866C08-0DEC-4C03-B69E-20DA227005E6}](https://github.com/user-attachments/assets/67e67970-640e-405f-866e-cd0d298f8d23)
 ![{D72B86F5-F50B-43B8-BFA7-AA010E46FBD1}](https://github.com/user-attachments/assets/f514d6d6-d0fa-4ab0-a611-b7431fb194c2)
 
+## web01: Logging Authorization Events
 
+On web01 I modified the rsyslog client configuration so events are forwarded to my log server. To start I ran the command `sudo nano /etc/rsyslog.d/sec350-client.conf`. I then added the following: 
+
+![{18647EB8-A981-4713-9DAA-68DABCE35A17}](https://github.com/user-attachments/assets/a4bd69eb-45ea-4197-811e-919851501592)
+
+I then restarted 
 
 
 
