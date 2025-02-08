@@ -32,4 +32,9 @@ After I was able to ping google!
 ### Remote Desktop install
 Following the tutorial in the lab I was then able to set up a remote desktop on the system. I first logged into chrome under my email. After logging in I navigated to remotedesktop.google.com. Here I went to _set up via SSH_ and downloaded the Debian distribution. I then navigated to the download folder `cd /home/elizabeth/Downloads`. I then ran the command `sudo apt install ./chrome-remote-desktop_current_amd64.deb`. to download the remote desktop. 
 
+While trying to download I ran into a few errors, while trying to run the configuration command I got this error. 
+![{D353EAD9-3415-499F-8B1B-4471D9179504}](https://github.com/user-attachments/assets/078465a7-7591-4192-a792-fc1eb780d73b)
+
+## log01: Log Organization on log01
+Now I went into log01 and went into my rsyslog.conf file, 
 
