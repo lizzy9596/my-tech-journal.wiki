@@ -9,7 +9,7 @@
 
 2. [**log01 log management**](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#log01-log-organization-on-log01)
 
-3. [web01 logging](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#web01-logging-authorization-events)
+3. [**web01 logging**](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#web01-logging-authorization-events)
 
 ## Set up mgmt01
 To start I made sure mgmt01 was connected to the LAN network, I then opened the GUI and configured the system as followed. 
@@ -61,7 +61,7 @@ On web01 I modified the rsyslog client configuration so events are forwarded to 
 
 ![{18647EB8-A981-4713-9DAA-68DABCE35A17}](https://github.com/user-attachments/assets/a4bd69eb-45ea-4197-811e-919851501592)
 
-I then restarted 
+I then restarted rsyslog and ssh into web01 from rw01. Making sure to have a few failed attempts to get logs. After generating logs I ssh into log01 from mgmt01 to view the logs generated. I then ran this command to see the logs. `cat /var/log/remote-syslog/web01-elizabeth/2025.02.07.SEC350-log`.
 
 
 
