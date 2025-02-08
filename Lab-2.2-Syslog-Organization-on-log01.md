@@ -7,6 +7,8 @@
     
     B. [Remote Desktop install](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#remote-desktop-install)
 
+2. [log01 log management](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01/_edit#log01-log-organization-on-log01)
+
 ## Set up mgmt01
 To start I made sure mgmt01 was connected to the LAN network, I then opened the GUI and configured the system as followed. 
 ![{074EFC1B-CE38-4B9E-9E8B-702D43BAD00D}](https://github.com/user-attachments/assets/ee2e6463-3cb2-403a-98e2-0310c48f9ef4)
@@ -36,5 +38,14 @@ While trying to download I ran into a few errors, while trying to run the config
 ![{D353EAD9-3415-499F-8B1B-4471D9179504}](https://github.com/user-attachments/assets/078465a7-7591-4192-a792-fc1eb780d73b)
 
 ## log01: Log Organization on log01
-Now I went into log01 and went into my rsyslog.conf file, 
+Now I went into log01 and went into my rsyslog.conf file, by running the command `sudo vi /etc/rsyslog.conf`. I commented out the lines from last lab. 
+![{2DBDBDAF-658E-472B-84BB-B17631A6D406}](https://github.com/user-attachments/assets/0faba070-246c-409a-9d8b-364511a51bf1)
+
+For the next part of the configuration I sshed into log01 from mgmt01 using `ssh 172.16.50.5`. After saving I created a new configuration file using `sudo vi /etc/rsylog.d/03-sec350.conf` and filling it with the contents from this [repository](
+https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf)
+(linked in lab). After configuring I restarted rsyslog. 
+
+![{22A088FD-4931-485A-9598-0232846831D5}](https://github.com/user-attachments/assets/cc4852b0-f11c-47dd-ba5e-c501db7a29bb)
+
+
 
