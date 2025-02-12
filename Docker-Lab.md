@@ -3,6 +3,7 @@ The goal of this lab is to configure docker01 and gain experience using docker.
 
 ## Parts:
 1. [**Configuration**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab#configuration)
+2. [**Install Docker**](
 
 ## Configuration:
 To start I connected the system to the LAN.
@@ -41,6 +42,12 @@ To start I changed the hosts by doing `sudo nano /etc/hosts` and changed the loo
 
 To join to the domain again  I ran the command `sudo apt-get install krb5-user samba sssd sssd-tools libnss-sss libpam-sss ntp ntpdate realmd adcli`. I was then able to add AD01 as a administrative server.
 ![{6954CD10-ED7C-4E53-ABC7-BFC07537970A}](https://github.com/user-attachments/assets/89ef34b3-8282-4673-9fa4-130fdc91a802)
+
+After restarting ssh and editing the configuration file I was able to ssh in! 
+![{8985AFF6-69A5-470B-BAFE-FC3351072A79}](https://github.com/user-attachments/assets/35f15861-59a8-4a25-96b1-2af425c01e6e)
+
+## Docker
+
 
 
 
