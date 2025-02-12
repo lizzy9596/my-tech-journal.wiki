@@ -6,7 +6,8 @@ The goal of this lab is to configure docker01 and gain experience using docker.
 2. [**Install Docker**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#docker)
 3. [**Install Docker Compose**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#install-docker-compose)
 4. [**"Hello SYS265" Docker image**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#hello-sys265-docker-image)
-5.[**Docker Arch Linux Container**]()
+5. [**Docker Arch Linux Container**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#docker-arch-linux-container)
+6. [**Docker Web Application**]()
 
 ## Configuration:
 To start I connected the system to the LAN.
@@ -99,4 +100,6 @@ For this section, I ran the below commands to see (from lab):
 4. the kernel being used by the Ubuntu container.
 
 ![{175EC55E-99BB-4E6D-998D-64AA8679141C}](https://github.com/user-attachments/assets/a6305f73-c382-41ac-9c59-df4f381a3c90)
+
+
 
