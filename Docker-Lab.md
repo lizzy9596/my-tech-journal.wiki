@@ -23,5 +23,18 @@ I then ran the command sudo nano /etc/cloud/cloud.cfg and changed the preserve_h
 
 ![{AA506B49-B532-4A0B-801B-4463267BEC76}](https://github.com/user-attachments/assets/44ecd837-abb5-4b21-b78d-b8537df37136)
 
-I then needed to configure the ssh file. I opened the file with  `sudo nano /etc/ssh/sshd_config`. I then uncommented and add no to the _PermitRootLogin_.
+I then needed to configure the ssh file. I opened the file with  `sudo nano /etc/ssh/sshd_config`. I then uncommented and add no to the _PermitRootLogin_. After I restarted ssh using `sudo service ssh restart`
+
+![{2741DC12-C44F-46EF-928C-666448C7FB0C}](https://github.com/user-attachments/assets/94cd1174-6ea1-4d12-87c9-668bfd44d981)
+
+I then needed to add docker01 to the domain. I followed this [Rescource](https://mattglass-it.com/ubuntu-domain-join/). To start I changed the hostname using the same command as earlier, but adding elizabeth.local to the end. Next I needed to configure the /resolve.conf file, but the domain was already there!
+
+![{A0E8A51E-CD79-427F-AE2D-DE3D60544865}](https://github.com/user-attachments/assets/27fb6ffb-4998-4f74-8ebc-2b03968a03e4)
+
+I then went into mgmt01 to update the DNS records with docker01.
+![{FCE21F92-E5C7-4F58-9844-C1E612414121}](https://github.com/user-attachments/assets/d4d3364c-82aa-4569-a971-cf5199fd9f7f)
+
+
+
+
 
