@@ -7,7 +7,9 @@ The goal of this lab is to configure docker01 and gain experience using docker.
 3. [**Install Docker Compose**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#install-docker-compose)
 4. [**"Hello SYS265" Docker image**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#hello-sys265-docker-image)
 5. [**Docker Arch Linux Container**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#docker-arch-linux-container)
-6. [**Docker Web Application**]()
+6. [**Docker Web Application**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#docker-web-application)
+7. [**Docker Networking**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#docker-networking)
+8. [**Dockerized Wordpress**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#dockerized-wordpress)
 
 ## Configuration:
 To start I connected the system to the LAN.
@@ -104,4 +106,8 @@ For this section, I ran the below commands to see (from lab):
 ## Docker Web Application
 After looking into the containerization I was able to move on to the web installation. I ran the command `docker run -d -P docker/getting-started` to install a simple Python web application.
 
+## Docker Networking
+With the networking running I needed to configure my firewal. I first installed with `sudo apt install firewalld` and then added my port using `sudo firewall-cmd --permanent --add-port=32768/tcp`. I was then able to run `docker ps`
+
+## Dockerized Wordpress
 
