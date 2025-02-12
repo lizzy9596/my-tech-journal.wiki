@@ -3,7 +3,7 @@ The goal of this lab is to configure docker01 and gain experience using docker.
 
 ## Parts:
 1. [**Configuration**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab#configuration)
-2. [**Install Docker**](
+2. [**Install Docker**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#docker)
 
 ## Configuration:
 To start I connected the system to the LAN.
@@ -48,7 +48,23 @@ After restarting ssh and editing the configuration file I was able to ssh in!
 
 ## Docker
 
+Using steps 1-3 of the [rescoure](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04) linked in the lab I was able to install docker.
 
+To start I made sure packages were updated using `sudo apt update`. 
+I then ran the following commands to install docker:
+> #Allows apt to use packages over HTTPS:
+> 
+> sudo apt install apt-transport-https ca-certificates curl software-properties-common
+> 
+> #GPG key install
+> 
+> curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add 
+> 
 
+> sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+> 
+> sudo apt install docker-ce
+> 
+> sudo systemctl status docker
 
 
