@@ -7,9 +7,9 @@ The goal of this lab is to configure docker01 and gain experience using docker.
 ## Configuration:
 To start I connected the system to the LAN.
 
-After getting the system booted, I ran the command `sudo nano /etc/netplan/00-installer-config.yaml` . I then edited the file as followed:
+After getting the system booted, I ran the command `sudo nano /etc/netplan/00-installer-config.yaml` . I then edited the file as followed ([rescoure](https://gal.vin/posts/2023/ubuntu-static-ip/):
 
-![{47175E51-8A3A-4602-810E-4180BCB7A4F3}](https://github.com/user-attachments/assets/0739155a-196f-4344-a2b0-926d531dd89a)
+![{10F4A504-A133-4A17-808B-A35DE3828AF0}](https://github.com/user-attachments/assets/23b122b7-4ac1-4d99-86aa-d30660a1486c)
 
 After I updated with the command `sudo netplan apply`, I did get a error about inconsistent indentation and had to update the file. 
 
@@ -34,6 +34,13 @@ I then needed to add docker01 to the domain. I followed this [Rescource](https:/
 I then went into mgmt01 to update the DNS records with docker01.
 ![{FCE21F92-E5C7-4F58-9844-C1E612414121}](https://github.com/user-attachments/assets/d4d3364c-82aa-4569-a971-cf5199fd9f7f)
 
+I was unable to ssh, so I needed to do some further configuration. 
+To start I changed the hosts by doing `sudo nano /etc/hosts` and changed the loopback addresses.
+
+![{564B8929-F6B5-4D2A-9BDA-6BAFCAC0B1CC}](https://github.com/user-attachments/assets/c0bc298e-c8fb-46d4-ae04-7537f0ac9295)
+
+To join to the domain again  I ran the command `sudo apt-get install krb5-user samba sssd sssd-tools libnss-sss libpam-sss ntp ntpdate realmd adcli`. I was then able to add AD01 as a administrative server.
+![{6954CD10-ED7C-4E53-ABC7-BFC07537970A}](https://github.com/user-attachments/assets/89ef34b3-8282-4673-9fa4-130fdc91a802)
 
 
 
