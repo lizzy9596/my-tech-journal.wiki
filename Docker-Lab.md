@@ -6,6 +6,7 @@ The goal of this lab is to configure docker01 and gain experience using docker.
 2. [**Install Docker**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#docker)
 3. [**Install Docker Compose**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#install-docker-compose)
 4. [**"Hello SYS265" Docker image**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#hello-sys265-docker-image)
+5.[**Docker Arch Linux Container**]
 
 ## Configuration:
 To start I connected the system to the LAN.
