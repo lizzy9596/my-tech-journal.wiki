@@ -4,7 +4,8 @@ The goal of this lab is to configure docker01 and gain experience using docker.
 ## Parts:
 1. [**Configuration**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab#configuration)
 2. [**Install Docker**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#docker)
-3. [**Install Docker Compose**]()
+3. [**Install Docker Compose**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#install-docker-compose)
+4. [**"Hello SYS265" Docker image**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#hello-sys265-docker-image)
 
 ## Configuration:
 To start I connected the system to the LAN.
@@ -81,3 +82,8 @@ I then added Elizabeth-adm to docker by running `sudo usermod -aG docker ${USER}
 
 ## Install Docker Compose
 Following the [rescoure](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04) in the lab I needed to install the docker compose. To install I ran `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`, and then set the permissions using `command sudo chmod +x /usr/local/bin/docker-compose`.
+
+![{D7289D1C-CF7E-4B46-AF63-CCFA0CBCA6D9}](https://github.com/user-attachments/assets/082b9e8e-3b69-40e0-ac66-896599d5c02d)
+
+## "Hello SYS265" Docker image
+
