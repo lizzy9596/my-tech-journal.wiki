@@ -60,7 +60,7 @@ I then ran the following commands to install docker:
 > 
 > curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add 
 > 
-># Add docker to APT sources
+> #Add docker to APT sources
 > 
 > sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
 > 
@@ -73,6 +73,10 @@ I then ran the following commands to install docker:
 After I was able to run docker!
 
 ![{246C6D14-A49A-42E8-B01A-DE34328F4CD0}](https://github.com/user-attachments/assets/0f8e78dd-92c3-42a5-b9b1-35810ba62dfb)
+
+I then added Elizabeth-adm to docker by running `sudo usermod -aG docker ${USER}`. I was able to confirm by running `su elizabeth-adm` and then groups.
+
+![{E3CD6DB3-0685-4C46-8F02-D94697E5813F}](https://github.com/user-attachments/assets/ef7eb254-7c3f-4449-8ff0-026968faa20a)
 
 
 
