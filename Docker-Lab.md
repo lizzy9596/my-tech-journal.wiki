@@ -1,9 +1,10 @@
-## Docker Lab
+# Docker Lab
 The goal of this lab is to configure docker01 and gain experience using docker. 
 
 ## Parts:
 1. [**Configuration**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab#configuration)
 2. [**Install Docker**](https://github.com/lizzy9596/my-tech-journal/wiki/Docker-Lab/_edit#docker)
+3. [**Install Docker Compose**]()
 
 ## Configuration:
 To start I connected the system to the LAN.
@@ -78,5 +79,5 @@ I then added Elizabeth-adm to docker by running `sudo usermod -aG docker ${USER}
 
 ![{E3CD6DB3-0685-4C46-8F02-D94697E5813F}](https://github.com/user-attachments/assets/ef7eb254-7c3f-4449-8ff0-026968faa20a)
 
-
-
+## Install Docker Compose
+Following the [rescoure](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04) in the lab I needed to install the docker compose. 
