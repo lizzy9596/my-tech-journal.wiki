@@ -80,4 +80,4 @@ I then added Elizabeth-adm to docker by running `sudo usermod -aG docker ${USER}
 ![{E3CD6DB3-0685-4C46-8F02-D94697E5813F}](https://github.com/user-attachments/assets/ef7eb254-7c3f-4449-8ff0-026968faa20a)
 
 ## Install Docker Compose
-Following the [rescoure](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04) in the lab I needed to install the docker compose. To install I ran `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose', and then set the permissions using 'command sudo chmod +x /usr/local/bin/docker-compose'.
+Following the [rescoure](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04) in the lab I needed to install the docker compose. To install I ran `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`, and then set the permissions using `command sudo chmod +x /usr/local/bin/docker-compose`.
