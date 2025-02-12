@@ -101,5 +101,7 @@ For this section, I ran the below commands to see (from lab):
 
 ![{175EC55E-99BB-4E6D-998D-64AA8679141C}](https://github.com/user-attachments/assets/a6305f73-c382-41ac-9c59-df4f381a3c90)
 
+## Docker Web Application
+After looking into the containerization I was able to move on to the web installation. I ran the command `docker run -d -P docker/getting-started` to install a simple Python web application.
 
 
