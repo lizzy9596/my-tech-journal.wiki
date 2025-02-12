@@ -86,4 +86,7 @@ Following the [rescoure](https://www.digitalocean.com/community/tutorials/how-to
 ![{D7289D1C-CF7E-4B46-AF63-CCFA0CBCA6D9}](https://github.com/user-attachments/assets/082b9e8e-3b69-40e0-ac66-896599d5c02d)
 
 ## "Hello SYS265" Docker image
+I then ran the command `docker run --rm archlinux:latest /bin/echo "Hello SYS-265 NOT SO SNOWY DAYS"` to pull the Arch Linux command and then a echo to show my message. 
+![{5463583A-34DE-4BC4-9956-CBC92108DCA1}](https://github.com/user-attachments/assets/1db27f67-0b03-4694-8712-338f6060cc93)
+
 
