@@ -3,6 +3,8 @@
 ## Parts
 1. [Configure WKS01](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-wks01)
 2. [Update Firewall](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#update-firewall)
+3. [Configure fw-mgmt](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-fw-mgmt)
+4. 
 
 ## Overview
 In this lab i worked on segmenting my network and adding a new firewall. Below is a diagram from the lab. 
@@ -28,5 +30,15 @@ Now I needed to create a NAT rule on fw01  between MGMT and the WAN Network. To 
 > I added save at the end
 
 ## Configure fw-mgmt
+I began by cabling fw-mgmt with Network Adapter 1 as the LAN and Network Adapter 2 as MGMT. 
 
+I then started the VM and ran the following commands to configure:
+![image](https://github.com/user-attachments/assets/7f972982-7d18-4b4d-a893-288e7b47739c)
+
+Next I needed to configure the DNS forwarding:
+![image](https://github.com/user-attachments/assets/4ed55da4-39fe-46f1-b3d5-5377e6c0d7df)
+
+I then decided to change the user using `set system login user elizabeth authentication plaintext-password [password]`
+
+## Configure mgmt02
 
