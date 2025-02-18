@@ -43,6 +43,7 @@ I then decided to change the user using `set system login user elizabeth authent
 
 ## Configure mgmt02
 To start I connected mgmt02 to the network. I then followed the same configuration as wks01 but the network settings were:
+
 > IP Address:  172.16.200.11
 > 
 > Netmask:  255.255.255.240 (yes this is a /28)
