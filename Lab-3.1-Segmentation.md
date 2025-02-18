@@ -2,7 +2,7 @@
 
 ## Parts
 1. [Configure WKS01](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-wks01)
-2. 
+2. [Update Firewall](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#update-firewall)
 
 ## Overview
 In this lab i worked on segmenting my network and adding a new firewall. Below is a diagram from the lab. 
@@ -23,3 +23,10 @@ To start I connected wks01 to the LAN. I then changed the hostname in properties
 Finally I created a new named user in my local admin account by using lusrmgr.
 
 ## Update Firewall 
+Now I needed to create a NAT rule on fw01  between MGMT and the WAN Network. To do this I ran:
+![{B7A4C3FA-ECC8-4726-B976-1DB3AAA9A0F7}](https://github.com/user-attachments/assets/9ad2195b-68b6-40ab-b1c8-ee4c8a452444) 
+> I added save at the end
+
+## Configure fw-mgmt
+
+
