@@ -69,5 +69,5 @@ After I confirmed that management was connected to the network.
 
 ![image](https://github.com/user-attachments/assets/ad23821a-f344-484a-b0ca-4311942fb335)
 
-## Shutdown log01
+## Configure server wazuh
 Now I was able to shut down log01 and configure wazuh for all my logging. 
