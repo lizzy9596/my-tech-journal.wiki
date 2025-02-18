@@ -6,6 +6,7 @@
 3. [Configure fw-mgmt](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-fw-mgmt)
 4. [Configure mgmt02](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-mgmt02)
 5. [Rip On Fw1 and Fw-mgmt](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#rip-on-fw1-and-fw-mgmt)
+6. 
 
 ## Overview
 In this lab i worked on segmenting my network and adding a new firewall. Below is a diagram from the lab. 
@@ -68,3 +69,5 @@ After I confirmed that management was connected to the network.
 
 ![image](https://github.com/user-attachments/assets/ad23821a-f344-484a-b0ca-4311942fb335)
 
+## Shutdown log01
+Now I was able to shut down log01 and configure wazuh for all my logging. 
