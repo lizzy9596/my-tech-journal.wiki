@@ -1,4 +1,4 @@
-## Sementation
+## Segmentation
 
 ## Parts
 1. [Configure WKS01](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-wks01)
