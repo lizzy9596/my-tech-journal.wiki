@@ -13,11 +13,13 @@ In this lab i worked on segmenting my network and adding a new firewall. Below i
 To start I connected wks01 to the LAN. I then changed the hostname in properties to to wks01-elizabeth. Next, I adjusted the network settings to the below: 
 
 > IP Address:  172.16.150.50
-
+> 
 > Netmask:  255.255.255.0
-
+> 
 > Gateway:  172.16.150.2
-
+> 
 > DNS:  172.16.150.2
 
 Finally I created a new named user in my local admin account by using lusrmgr.
+
+## Update Firewall 
