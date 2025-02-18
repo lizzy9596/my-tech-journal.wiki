@@ -4,7 +4,7 @@
 1. [Configure WKS01](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-wks01)
 2. [Update Firewall](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#update-firewall)
 3. [Configure fw-mgmt](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-fw-mgmt)
-4. 
+4. [Configure mgmt02](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-mgmt02)
 
 ## Overview
 In this lab i worked on segmenting my network and adding a new firewall. Below is a diagram from the lab. 
@@ -41,4 +41,14 @@ Next I needed to configure the DNS forwarding:
 I then decided to change the user using `set system login user elizabeth authentication plaintext-password [password]`
 
 ## Configure mgmt02
+To start I connected mgmt02 to the network. I then followed the same configuration as wks01 but the network settings were:
+> IP Address:  172.16.200.11
+> 
+> Netmask:  255.255.255.240 (yes this is a /28)
+> 
+> Gateway:  172.16.200.2
+> 
+> DNS:  172.16.200.2
+
+
 
