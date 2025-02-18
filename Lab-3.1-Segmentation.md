@@ -63,3 +63,8 @@ On fw-mgmt, I needed to enable RIP on eth0 and advertise to the mgmt network. I 
 > set protocols rip interface eth0
 > 
 > set protocols rip network 172.16.200.0/28
+
+After I confirmed that management was connected to the network.
+
+![image](https://github.com/user-attachments/assets/ad23821a-f344-484a-b0ca-4311942fb335)
+
