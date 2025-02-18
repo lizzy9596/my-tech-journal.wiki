@@ -50,5 +50,6 @@ To start I connected mgmt02 to the network. I then followed the same configurati
 > 
 > DNS:  172.16.200.2
 
+## RIP on FW1 and FW-MGMT
 
 
