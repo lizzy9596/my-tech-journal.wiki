@@ -1,7 +1,8 @@
 ## Sementation
 
 ## Parts
-1. Configure WKS01
+1. [Configure WKS01](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-wks01)
+2. 
 
 ## Overview
 In this lab i worked on segmenting my network and adding a new firewall. Below is a diagram from the lab. 
@@ -9,3 +10,14 @@ In this lab i worked on segmenting my network and adding a new firewall. Below i
 ![{32AE7704-65A8-425F-B273-5D0A953BC1EB}](https://github.com/user-attachments/assets/91bc2272-2656-4552-95e8-a3d6050db00c)
 
 ## Configure WKS01
+To start I connected wks01 to the LAN. I then changed the hostname in properties to to wks01-elizabeth. Next, I adjusted the network settings to the below: 
+
+> IP Address:  172.16.150.50
+
+> Netmask:  255.255.255.0
+
+> Gateway:  172.16.150.2
+
+> DNS:  172.16.150.2
+
+Finally I created a new named user in my local admin account by using lusrmgr.
