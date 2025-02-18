@@ -46,12 +46,20 @@ To start I connected mgmt02 to the network. I then followed the same configurati
 
 > IP Address:  172.16.200.11
 > 
-> Netmask:  255.255.255.240 (yes this is a /28)
+> Netmask:  255.255.255.240 (this is /28)
 > 
 > Gateway:  172.16.200.2
 > 
 > DNS:  172.16.200.2
 
 ## RIP on FW1 and FW-MGMT
-
-
+### FW1 Configuration
+On fw01, I needed to enable RIP on eth2 and advertise to the DMZ network. I used these commands:
+> set protocols rip interface eth2
+> 
+> set protocols rip network 172.16.50.0/29
+### FW-mgmt Configuration
+On fw-mgmt, I needed to enable RIP on eth0 and advertise to the mgmt network. I used these commands:
+> set protocols rip interface eth0
+> 
+> set protocols rip network 172.16.200.0/28
