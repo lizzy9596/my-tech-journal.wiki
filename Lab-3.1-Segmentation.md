@@ -79,4 +79,4 @@ For the network settings I needed to use netplan. To start I opened the netplan 
 
 After I applied the changes using `sudo netplan apply`.
 
-Next I set the hostname using `sudo hostnamectl set-hostname wazuh-elizabeth`. 
+Next I set the hostname using `sudo hostnamectl set-hostname wazuh-elizabeth`. I made my sudo user Elizabeth with `sudo add user elizabeth` and `sudo add Elizabeth sudo`. 
