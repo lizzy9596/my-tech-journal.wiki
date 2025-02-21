@@ -61,6 +61,7 @@ On fw01, I needed to enable RIP on eth2 and advertise to the DMZ network. I used
 > set protocols rip network 172.16.50.0/29
 ### FW-mgmt Configuration
 On fw-mgmt, I needed to enable RIP on eth0 and advertise to the mgmt network. I used these commands:
+
 > set protocols rip interface eth0
 > 
 > set protocols rip network 172.16.200.0/28
@@ -71,3 +72,10 @@ After I confirmed that management was connected to the network.
 
 ## Configure server wazuh
 Now I was able to shut down log01 and configure wazuh for all my logging. 
+
+Network settings as follows:
+> IP: 172.16.200.10/28
+> 
+> Gateway:  172.16.200.2
+> 
+> DNS: 172.16.200.2	
