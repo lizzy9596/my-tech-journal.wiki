@@ -79,4 +79,8 @@ For the network settings I needed to use netplan. To start I opened the netplan 
 
 After I applied the changes using `sudo netplan apply`.
 
-Next I set the hostname using `sudo hostnamectl set-hostname wazuh-elizabeth`. I made my sudo user Elizabeth with `sudo add user elizabeth` and `sudo add Elizabeth sudo`. 
+Next I set the hostname using `sudo hostnamectl set-hostname wazuh-elizabeth`. I made my sudo user Elizabeth with `sudo add user elizabeth` and `sudo add Elizabeth sudo`. After I was able to successfully connect to the internet and curl my webserver. 
+
+![image](https://github.com/user-attachments/assets/8f7a33e4-cbf2-4af0-b851-ecbf5b34a462)
+
+## Update client logging configurations
