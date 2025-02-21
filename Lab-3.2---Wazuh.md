@@ -45,5 +45,15 @@ I then needed to reload the daemons and start the agents:
 > 
 > sudo systemctl start wazuh-agent
 
+Now I was able to see my web01 on the agents:
+
+![{7B21D367-7E8D-488E-A3A4-1451092F7BF9}](https://github.com/user-attachments/assets/de315c27-0434-4078-a2ee-3ea7397697ba)
+
+Next I needed to create some events to look at wazuhs security events tab, to do this I just tried to ssh into web01 using invalid credentials:
+
+![{290A12B5-37D5-417D-A16C-05C6AF6129F7}](https://github.com/user-attachments/assets/09f25d52-8a64-4921-a0e6-569a4e77fa7b)
+
+
+
 ## Notes
 
