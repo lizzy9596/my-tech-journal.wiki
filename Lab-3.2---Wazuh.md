@@ -19,8 +19,20 @@ sudo bash ./wazuh-install.sh -i -o -a`
 
 After the installation I recorded my password and navigated to the wazuh server using HTTP://172.16.200.10. I logged in with the credentials providers. Here's the dashboard:
 
+![{5A7AE39D-70E1-4BF8-AE2C-8B704FDBEDE0}](https://github.com/user-attachments/assets/b254f08d-9c30-405c-907e-88927554664d)
 
 ## Wazuh agent web01
+Now that I have the dashboard I was able to start configuring the agents. To start I opened the groups tab in Wazuh found here and created a group called linux:
+
+![{9A886B10-83FB-4360-8444-8C193F962712}](https://github.com/user-attachments/assets/9103dd5d-37c3-4064-bc84-fa0996c6b790)
+
+I then navigated to the agents screen in Wazuh and deploied a new agent with the following configuration:
+* Redhat/CentoS
+* CentOS 6 or higher (Note, it will work on rocky 8)
+* x86_64
+* 172.16.200.10
+* Linux
+
 
 ## Notes
 
