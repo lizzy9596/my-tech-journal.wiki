@@ -7,6 +7,7 @@
 4. [Configure mgmt02](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-mgmt02)
 5. [Rip On Fw1 and Fw-mgmt](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#rip-on-fw1-and-fw-mgmt)
 6. [Configure wazuh](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-server-wazuh)
+7. [Client logging Configuration](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#update-client-logging-configurations)
 
 ## Overview
 In this lab i worked on segmenting my network and adding a new firewall. Below is a diagram from the lab. 
@@ -84,3 +85,7 @@ Next I set the hostname using `sudo hostnamectl set-hostname wazuh-elizabeth`. I
 ![image](https://github.com/user-attachments/assets/8f7a33e4-cbf2-4af0-b851-ecbf5b34a462)
 
 ## Update client logging configurations
+On web01, I needed to remove rsyslog dropin configuration from /etc/rsyslog.d . I did this by navigating to the rsylog directory `cd /etc/ryslog.d`, then I removed with `rm sec250.conf` and `sudo systemctl restart rsyslog`. 
+
+On fw01 I needed to delete the syslog host 172.16.50.5. I did this by running 'delete system syslog host 172.16.50.5'
+
