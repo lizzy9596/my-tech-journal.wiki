@@ -8,6 +8,7 @@
 5. [Rip On Fw1 and Fw-mgmt](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#rip-on-fw1-and-fw-mgmt)
 6. [Configure wazuh](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-server-wazuh)
 7. [Client logging Configuration](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#update-client-logging-configurations)
+8. [Firewall Configuration](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation/_edit#firewall-config)
 
 ## Overview
 In this lab i worked on segmenting my network and adding a new firewall. Below is a diagram from the lab. 
@@ -89,3 +90,10 @@ On web01, I needed to remove rsyslog dropin configuration from /etc/rsyslog.d . 
 
 On fw01 I needed to delete the syslog host 172.16.50.5. I did this by running 'delete system syslog host 172.16.50.5'
 
+## Firewall config
+I am showing my firewall configurations for both firewalls using: `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`
+
+### Fw01
+![image](https://github.com/user-attachments/assets/8e1efa3d-f696-4290-8782-255a17a478e2)
+
+## fw-mgmt
