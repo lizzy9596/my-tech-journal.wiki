@@ -33,6 +33,17 @@ I then navigated to the agents screen in Wazuh and deploied a new agent with the
 * 172.16.200.10
 * Linux
 
+I then used the comnmand provided and downloaded the agent on Web01. Command:
+
+![{F04811FC-D6EC-4305-9205-5DA113DB6747}](https://github.com/user-attachments/assets/b44b6c2e-10bc-4942-bf6e-4412468d2c7e)
+
+I then needed to reload the daemons and start the agents:
+
+> sudo systemctl daemon-reload
+> 
+> sudo systemctl enable wazuh-agent
+> 
+> sudo systemctl start wazuh-agent
 
 ## Notes
 
