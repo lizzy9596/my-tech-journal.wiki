@@ -73,6 +73,7 @@ After I confirmed that management was connected to the network.
 ## Configure server wazuh
 Now I was able to shut down log01 and configure wazuh for all my logging. 
 
+For the network settings I needed to use netplan, 
 Network settings as follows:
 > IP: 172.16.200.10/28
 > 
