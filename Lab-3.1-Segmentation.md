@@ -73,10 +73,10 @@ After I confirmed that management was connected to the network.
 ## Configure server wazuh
 Now I was able to shut down log01 and configure wazuh for all my logging. 
 
-For the network settings I needed to use netplan, 
-Network settings as follows:
-> IP: 172.16.200.10/28
-> 
-> Gateway:  172.16.200.2
-> 
-> DNS: 172.16.200.2	
+For the network settings I needed to use netplan. To start I opened the netplan configuration file using `/etc/netplan/00-installer-config.yaml`. Following the configuration from a classmate I found in the gmail chat. I changed the file as shown:
+ 
+![image](https://github.com/user-attachments/assets/0f28c4b8-94ca-4ea5-b2a9-58c6b6d7aaf5)
+
+After I applied the changes using `sudo netplan apply`.
+
+Next I set the hostname using `sudo hostnamectl set-hostname wazuh-elizabeth`. 
