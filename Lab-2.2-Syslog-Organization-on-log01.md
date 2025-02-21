@@ -1,4 +1,5 @@
 # Syslog Organization on log01
+In this lab, I learned how to do logging.
 
 ## Parts:
 1. [**Set up mgmt01**](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-2.2-Syslog-Organization-on-log01#set-up-mgmt01)
