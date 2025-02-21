@@ -27,23 +27,28 @@ I then ran the command `sudo -i` to run commands in root. I then changed the pas
 I need to change the firewalls to get mgmt01 to connect to the internet. To start I opened fw01 and entered the configuration mode.
 
 To create a NAT rule for LAN to WAN I ran the below:
+
 ![{C5713A55-FE6F-4017-8F8A-BB7EF9D08A98}](https://github.com/user-attachments/assets/9a3cb0ac-355b-46c3-bccb-841b48f19b00)
 ![{9629DDC6-4451-44EE-8DA2-4A7D316BCD30}](https://github.com/user-attachments/assets/91ca5212-b8fe-404a-84fd-d544e0715d2e)
 
 Next, I configured the DNS forwarding to the DMZ network:
+
 ![{866050B8-549D-41E4-AA6C-DE29800C0C90}](https://github.com/user-attachments/assets/1a4f84c3-2e5c-403b-a553-29fb97268159)
 
 After I was able to ping google!
+
 ![{E8D2B69B-3932-441C-B0FC-C70129ED9387}](https://github.com/user-attachments/assets/a3dcd446-ed2e-450d-92f4-f567737a864f)
 
 ### Remote Desktop install
 Following the tutorial in the lab I was then able to set up a remote desktop on the system. I first logged into chrome under my email. After logging in I navigated to remotedesktop.google.com. Here I went to _set up via SSH_ and downloaded the Debian distribution. I then navigated to the download folder `cd /home/elizabeth/Downloads`. I then ran the command `sudo apt install ./chrome-remote-desktop_current_amd64.deb`. to download the remote desktop. 
 
 While trying to download I ran into a few errors, while trying to run the configuration command I got this error. 
+
 ![{D353EAD9-3415-499F-8B1B-4471D9179504}](https://github.com/user-attachments/assets/078465a7-7591-4192-a792-fc1eb780d73b)
 
 ## log01: Log Organization on log01
-Now I went into log01 and went into my rsyslog.conf file, by running the command `sudo vi /etc/rsyslog.conf`. I commented out the lines from last lab. 
+Now I went into log01 and went into my rsyslog.conf file, by running the command `sudo vi /etc/rsyslog.conf`. I commented out the lines from last lab.
+ 
 ![{2DBDBDAF-658E-472B-84BB-B17631A6D406}](https://github.com/user-attachments/assets/0faba070-246c-409a-9d8b-364511a51bf1)
 
 For the next part of the configuration I sshed into log01 from mgmt01 using `ssh 172.16.50.5`. After saving I created a new configuration file using `sudo vi /etc/rsylog.d/03-sec350.conf` and filling it with the contents from this [repository](
@@ -55,6 +60,7 @@ https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf)
 I then went into web01 and ran the command `logger -t SEC350 Testing web01->log01 custom rsyslog configuration` to send a log. 
 
 Next I ran the following commands on mgmt01 to see the logs created:
+
 ![{75866C08-0DEC-4C03-B69E-20DA227005E6}](https://github.com/user-attachments/assets/67e67970-640e-405f-866e-cd0d298f8d23)
 ![{D72B86F5-F50B-43B8-BFA7-AA010E46FBD1}](https://github.com/user-attachments/assets/f514d6d6-d0fa-4ab0-a611-b7431fb194c2)
 
