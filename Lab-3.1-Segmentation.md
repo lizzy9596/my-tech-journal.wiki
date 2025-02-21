@@ -6,7 +6,7 @@
 3. [Configure fw-mgmt](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-fw-mgmt)
 4. [Configure mgmt02](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-mgmt02)
 5. [Rip On Fw1 and Fw-mgmt](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#rip-on-fw1-and-fw-mgmt)
-6. 
+6. [Configure wazuh](https://github.com/lizzy9596/my-tech-journal/wiki/Lab-3.1-Segmentation#configure-server-wazuh)
 
 ## Overview
 In this lab i worked on segmenting my network and adding a new firewall. Below is a diagram from the lab. 
