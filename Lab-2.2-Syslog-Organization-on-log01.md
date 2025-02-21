@@ -16,6 +16,7 @@ In this lab, I learned how to do logging.
 
 ## Set up mgmt01
 To start I made sure mgmt01 was connected to the LAN network, I then opened the GUI and configured the system as followed. 
+
 ![{074EFC1B-CE38-4B9E-9E8B-702D43BAD00D}](https://github.com/user-attachments/assets/ee2e6463-3cb2-403a-98e2-0310c48f9ef4)
 ![{30C59289-9779-4A05-BBAB-DC52B9EBCCA3}](https://github.com/user-attachments/assets/4416b8cd-b6be-432a-8ec4-e79c8b7928c0)
 
